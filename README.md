@@ -1,89 +1,97 @@
-# Hi there, I'm Rakshit Pal 👋
-
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=rakshit-pal&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-  <img src="https://img.shields.io/badge/Focus-AI%2FML%20%26%20GenAI-blue?style=flat" alt="Focus" />
-  <img src="https://img.shields.io/badge/Status-Learning%20%26%20Building-green?style=flat" alt="Status" />
-</p>
-
-A dedicated Computer Science student and software builder focused on **Machine Learning, Generative AI, and Cloud-Native Deployments**. Currently committed to a 300+ days deep dive into clean Python architecture, data engineering pipelines, and production-ready agentic systems.
-
----
-
-### 🚀 What I Am Working On
-
-- 🔭 **Current Focus:** Core Python engineering, Object-Oriented Programming (OOP), and algorithmic problem-solving.
-- 🧠 **Roadmap 2026:** Advancing methodically through Classical ML, Deep Learning, **FastAPI backend services**, **RAG Chatbots**, and **LangGraph Multi-Agent Systems**.
-- 🛠️ **Best Practices:** Writing modular scripts, maintaining strict environment isolation (`venv`), version-controlling daily progress with Git, and containerizing with Docker.
-- 🎯 **Target Milestone:** Designing, evaluating, and deploying autonomous AI agents integrated with modern cloud infrastructure.
-
----
-
-### 💻 Tech Stack & Tooling
-
-**Core Languages & Environment:**
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-</p>
-
-**Data Science & Machine Learning (In Progress):**
-<p align="left">
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-Learn" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-</p>
-
-**Cloud & AI Frameworks (Upcoming):**
-<p align="left">
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" alt="LangChain" />
-</p>
-
----
-
-### 📂 Featured Repositories & Projects
-
-| Project | Tech Stack | Description | Status |
-| :--- | :--- | :--- | :---: |
-| **[python-mastery](https://github.com/rakshit-pal/python-mastery)** | Python, OOP, JSON | Daily problem-solving logs, modular scripts, and core language implementations. | 🟢 Active |
-| **Attendance Tracking Engine** | Python, File I/O, CLI | Object-oriented academic CLI manager with automated 75% attendance alert thresholds. | 🟡 In Progress |
-| **Predictive Data Pipelines** | Pandas, Matplotlib, Scikit-Learn | End-to-end exploratory data analysis and feature engineering pipelines. | ⚪ Upcoming |
-
----
-
-### 📊 GitHub Activity & Metrics
-
+<!-- Animated Gradient Header -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rakshit-pal&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Rakshit's GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rakshit-pal&theme=tokyonight&hide_border=true" alt="Rakshit's GitHub Streak" width="48%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=210&section=header&text=Rakshit%20Pal&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=CSE%20Diploma%20Student%20%7C%20Frontend%20Developer%20%7C%20Applied%20AI%20Learner&descAlignY=60&descSize=16" width="100%" />
 </p>
 
+<!-- Animated Typing Tagline -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rakshit-pal&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=1st+Year+CSE+Diploma+Student+at+MPIT;Frontend+Developer+(HTML%2C+CSS%2C+JS%2C+React);Creator+of+LearnX10+Library+%26+JE+Quadcore;Learning+Python%2C+Power+BI%2C+RAG+%26+Agentic+AI" alt="Typing SVG" />
 </p>
 
----
-
-### 🌐 Connect With Me
-
-<p align="left">
+<!-- Minimal Profile Badges -->
+<p align="center">
+  <a href="https://linkedin.com/in/rakshit-pal-2a7119452">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
   <a href="mailto:rakshitpal9690@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://github.com/rakshit-pal" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <a href="https://youtube.com/@learn_x_10">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
   </a>
-  <a href="https://www.hackerrank.com/rakshit-pal" target="_blank">
-    <img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank" />
+  <a href="https://t.me/Learn_x_10">
+    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
   </a>
-  <a href="https://leetcode.com/rakshit-pal" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
-  </a>
+</p>
+
+---
+
+### About Me
+
+Hi, I'm **Rakshit Pal** — a 1st-year Diploma student in **Computer Science & Engineering** at **Mahamaya Polytechnic of Information Technology (MPIT), Bachhraon** (BTEUP) and **Class Representative (CR)** for the CSE branch.
+
+- 🌐 **What I Build:** Practical, responsive educational web platforms and quiz applications using **HTML, CSS, JavaScript, and React**.
+- 🚀 **Live Projects:** Running **LearnX10 Library** (study resource portal) and **JE Quadcore** (interactive quiz platform).
+- 🧠 **Currently Learning:** Strengthening **Python** fundamentals, data analysis with **Pandas & Power BI**, and exploring **Prompt Engineering, RAG, and Agentic AI** basics.
+- 🌱 **Recent Experience:** Completed the **70+ hour 1M1B Green Skills & Applied AI Internship** supported by **Microsoft, MeitY Startup Hub & Govt. of Uttar Pradesh**.
+
+---
+
+### Live Projects Showcase
+
+> *Source code for production websites is kept private. Click the buttons below to visit the live platforms or view project details.*
+
+| Project | What It Does | Tech Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **📚 LearnX10 Library** | Responsive educational resource library where school & polytechnic students access organized notes, study materials, and PDFs. | `HTML5` `CSS3` `JavaScript` `React` `Vercel` | [![Live Site](https://img.shields.io/badge/Visit_Live_Site-06B6D4?style=flat-square&logo=vercel&logoColor=white)](https://learnx10library.vercel.app) [![Repo](https://img.shields.io/badge/Details-1E293B?style=flat-square&logo=github&logoColor=white)](https://github.com/rakshit-pal/learnx10-library) |
+| **⚡LearnX10test** | Interactive online quiz & practice web platform designed to help students test concepts and prepare faster for exams. | `HTML5` `CSS3` `JavaScript` `React` `Vercel` | [![Live Site](https://img.shields.io/badge/Visit_Live_Site-6366F1?style=flat-square&logo=vercel&logoColor=white)](https://learnx10test.vercel.app/) [![Repo](https://img.shields.io/badge/Details-1E293B?style=flat-square&logo=github&logoColor=white)](https://github.com/rakshit-pal/je-quadcore) |
+
+---
+
+### Skills & Tools
+
+**Frontend & Web Development**  
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+**Python, Data & Applied AI (Currently Learning)**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Applied AI](https://img.shields.io/badge/RAG_%26_Agentic_AI-0EA5E9?style=for-the-badge&logo=openai&logoColor=white)
+
+**Developer & Productivity Tools**  
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![MS Office](https://img.shields.io/badge/MS_Office-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white)
+
+---
+
+### Certifications & Achievements
+
+- 🏅 **Green Skills & Applied AI Internship (70+ Hours)** — *1M1B, Microsoft, MeitY Startup Hub & Govt. of UP*
+- 🏅 **Mastering the Art of Prompting** — *IBM SkillsBuild*
+- 🏅 **AI Skills Passport** — *EY & Microsoft*
+- 🏅 **AI-Enabled Green Skills & Climate Action Bootcamp** — *1M1B, Microsoft & MeitY Startup Hub*
+- 🏅 **Viksit Bharat Young Leaders Dialogue (VBYLD) 2027 Quiz** — *Ministry of Youth Affairs & Sports (MYBharat)*
+
+---
+
+### GitHub Activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=rakshit-pal&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rakshit-pal&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Graph" />
+</p>
+
+<!-- Animated Gradient Footer -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:1D4ED8,100:0F172A&height=100&section=footer" width="100%" />
 </p>
